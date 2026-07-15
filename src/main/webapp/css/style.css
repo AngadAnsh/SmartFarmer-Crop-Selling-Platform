@@ -1,0 +1,205 @@
+/* ===== GLOBAL ===== */
+body {
+    font-family: Arial, sans-serif;
+    background: #f5f5f5; /* light grey like Flipkart */
+}
+
+/* ===== NAVBAR ===== */
+.navbar-brand {
+    font-size: 22px;
+}
+
+/* ===== HERO TEXT VISIBILITY (important) ===== */
+section h1,
+section p {
+    color: #222;
+}
+
+/* ===== TILE LINK ===== */
+.tile-link {
+    text-decoration: none;
+    color: black;
+    display: block;
+}
+
+/* ===== TILE CARD (Flipkart style) ===== */
+.tile-card {
+    background: #ffffff;
+    border-radius: 15px;
+    padding: 25px;
+
+    box-shadow: 0 3px 12px rgba(0,0,0,0.1);
+    transition: all 0.3s ease;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* ===== IMAGE ===== */
+.tile-card img {
+    width: 100%;
+    max-width: 110px;
+    height: 110px;
+    object-fit: contain;
+}
+
+/* ===== HOVER EFFECT ===== */
+.tile-card:hover {
+    transform: translateY(-8px) scale(1.05);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+/* ===== TEXT ===== */
+.tile-link h6 {
+    margin-top: 10px;
+    font-weight: 600;
+}
+
+.tile-link p {
+    margin: 0;
+    font-size: 14px;
+}
+
+/* ===== FOOTER ===== */
+footer {
+    font-size: 15px;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+    .tile-card {
+        padding: 15px;
+    }
+
+    .tile-card img {
+        max-width: 80px;
+        height: 80px;
+    }
+}
+/* ===== SCROLL ROW ===== */
+.scroll-container {
+    display: flex;
+    gap: 20px;
+    overflow-x: auto;
+    scroll-behavior: smooth;
+    padding: 10px;
+}
+
+/* HIDE SCROLLBAR */
+.scroll-container::-webkit-scrollbar {
+    display: none;
+}
+
+/* ITEM */
+.scroll-item {
+    min-width: 180px;
+    text-align: center;
+    text-decoration: none;
+    color: black;
+    flex-shrink: 0;
+}
+
+/* TILE CARD (reuse yours) */
+.tile-card {
+    background: white;
+    border-radius: 15px;
+    padding: 20px;
+
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+/* IMAGE */
+.tile-card img {
+    width: 100%;
+    max-width: 100px;
+    height: 100px;
+    object-fit: contain;
+}
+
+/* HOVER */
+.scroll-item:hover .tile-card {
+    transform: scale(1.05);
+}
+
+/* TEXT */
+.scroll-item h6 {
+    margin-top: 10px;
+    font-weight: 600;
+}
+
+.scroll-item p {
+    font-size: 14px;
+    color: #555;
+}
+
+/* ===== ARROWS ===== */
+.scroll-btn {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: 10;
+
+    background: white;
+    border: none;
+    width: 40px;
+    height: 40px;
+
+    border-radius: 50%;
+    font-size: 24px;
+    cursor: pointer;
+
+    box-shadow: 0 2px 10px rgba(0,0,0,0.2);
+}
+
+.scroll-btn.left {
+    left: -10px;
+}
+
+.scroll-btn.right {
+    right: -10px;
+}
+/* ===== EXPLORE SECTION ===== */
+/* ===== IMAGE FIX ===== */
+
+/* Explore section icons */
+
+/* Banner / Hero images */
+.hero-section img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* Side image in banner (farmer holding crops) */
+.banner-img {
+    width: 100%;
+    max-width: 400px;
+    height: auto;
+    border-radius: 15px;
+}
+
+/* Prevent any image from overflowing */
+img {
+    max-width: 100%;
+    height: auto;
+}
+/* Card container */
+/* Card */
+.explore-card {
+    background: #fff;
+    padding: 25px;
+    border-radius: 15px;
+    text-align: center;
+    height: 100%;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+}
+
+/* ✅ IMAGE FIX */
+.explore-icon {
+    width: 70px;
+    height: 70px;
+    object-fit: contain;   /* VERY IMPORTANT */
+    display: block;
+    margin: 0 auto 15px;
+}
